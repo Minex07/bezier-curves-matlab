@@ -34,9 +34,3 @@ proiect_logo
 proiect_logo_poligoane_control
 proiect_logo_casteljeau
 ```
-
-## Known limitations
-
-- The scripts do not call `clf` or `figure`, so running one twice draws over the previous drawing.
-- No `axis equal`, so the picture is stretched if the window is not in the right proportions.
-- The number of points per curve is fixed at 100.
